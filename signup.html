@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi Bazaar - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="container">
+
+        <h1>🌱 Krishi Bazaar</h1>
+        <p class="auth-subtitle">Create Your Account</p>
+
+        <form id="signupForm">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" type="text" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+
+            <label for="mobile">Mobile Number</label>
+            <input id="mobile" type="tel" placeholder="Enter mobile number" required>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Create password" required>
+
+            <label for="role">Register As</label>
+            <select id="role" required>
+                <option value="">Select User Type</option>
+                <option value="Farmer">Farmer</option>
+                <option value="Customer">Customer</option>
+                <option value="Retailer">Retailer</option>
+                <option value="Hotel">Hotel</option>
+            </select>
+
+            <button type="submit">Create Account</button>
+        </form>
+
+        <p class="auth-footer">Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
